@@ -27,7 +27,7 @@ const ResultMatrix = ({ recommendations, radicalCuller, medians, onReset }) => {
           className="flex items-center space-x-2 bg-slate-850 hover:bg-slate-800 text-slate-200 hover:text-slate-100 border border-slate-750 hover:border-slate-700 py-3 px-5 rounded-2xl text-sm font-bold shadow-md hover:shadow-lg transition-all duration-200"
         >
           <RefreshCw className="w-4 h-4" />
-          <span>Retake Quiz</span>
+          <span>Retake Test</span>
         </button>
       </div>
 
